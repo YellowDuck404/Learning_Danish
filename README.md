@@ -1,1 +1,83 @@
-# Learning_Danish
+# Learning Danish – Dansk Stamtræ (Family Tree)
+
+A vocabulary learning exercise for Danish learners. The idea is simple: fill in your own family members' names alongside the Danish relationship words, so the language connects to real people you already know.
+
+Danish is special in that it has **different words depending on which side of the family** someone is on — your father's mother is *farmor*, your mother's mother is *mormor*. This tree makes those distinctions visible.
+
+---
+
+## Files in this repository
+
+| File | What it is |
+|------|------------|
+| `dansk_stamtrae.md` | The full exercise — vocabulary, tree diagram, legend, practice sentences, and word list |
+| `dansk_stamtrae_for_mermaid_live.txt` | Just the diagram code, ready to paste into Mermaid Live Editor |
+
+---
+
+## How to visualize the family tree
+
+### Option A — Mermaid Live Editor (no account, no install)
+
+This is the easiest option. Works in any browser.
+
+1. Open **[mermaid.live](https://mermaid.live)** in your browser
+2. Open the file `dansk_stamtrae_for_mermaid_live.txt` in any text editor (Notepad is fine)
+3. Select all the text (`Ctrl+A`) and copy it (`Ctrl+C`)
+4. In Mermaid Live Editor, clear the left panel and paste your code (`Ctrl+V`)
+5. The diagram appears instantly on the right
+
+> The diagram is color-coded: grandparents, parents, siblings, in-laws, step-family, and grandchildren each have their own color.
+
+---
+
+### Option B — VS Code with Mermaid preview (for those who want to edit comfortably)
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/) (free)
+2. Install the extension **Markdown Preview Mermaid Support** by Matt Bierner
+   - Open VS Code → press `Ctrl+Shift+X` → search for the extension name → click Install
+3. Open `dansk_stamtrae.md` in VS Code
+4. Press `Ctrl+Shift+V` to open the preview panel
+5. The diagram renders inside the markdown document alongside the vocabulary and practice exercises
+
+---
+
+## How to fill in your family's names
+
+Open `dansk_stamtrae_for_mermaid_live.txt` (or the diagram section inside `dansk_stamtrae.md`) in a text editor. Find the node you want to update and replace `___` with the person's name.
+
+**Example — before:**
+```
+FM["👵 farmor<br>(father's mother)<br>⚡ side-specific<br>Navn: ___"]
+```
+
+**Example — after:**
+```
+FM["👵 farmor<br>(father's mother)<br>⚡ side-specific<br>Navn: Agnes"]
+```
+
+Do this for as many family members as you like. Nodes you leave as `___` simply stay blank — there is no need to fill every one.
+
+### Tips
+- Only edit the part after `Navn: ` — leave everything else on that line unchanged
+- Save the file, then paste into Mermaid Live Editor again to see the updated diagram
+- If your name contains a special character like `"`, replace it with `'` to avoid breaking the diagram
+
+---
+
+## What the symbols mean
+
+| Symbol | Meaning |
+|--------|---------|
+| ⚡ | **Side-specific** — Danish has a unique word depending on whether the relative is on your father's or mother's side |
+| 🔄 | **No distinction** — same Danish word regardless of side or direction |
+| `───` | Marriage / partnership |
+| `┄┄┄` | Step-relationship (*stedfamilie*) |
+
+---
+
+## About this project
+
+This repository is a personal learning portfolio covering data analytics, information modelling, and AI — applied to topics with everyday relevance. The family tree exercise is a starting point: a small, concrete project that combines structured data (a graph), a domain-specific vocabulary (Danish kinship terms), and a non-technical audience in mind.
+
+Contributions, corrections, and forks are welcome.

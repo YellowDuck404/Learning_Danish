@@ -1,0 +1,161 @@
+graph TD
+    %% ═══════════════════════════════
+    %% PATERNAL SIDE – fars side
+    %% ═══════════════════════════════
+
+    FF["👴 farfar<br>(father's father)<br>⚡ side-specific<br>Navn: ___"]
+    FM["👵 farmor<br>(father's mother)<br>⚡ side-specific<br>Navn: ___"]
+
+    FARBROR["👨 farbror / onkel<br>(father's brother)<br>⚡ side-specific<br>Navn: ___"]
+    FASTER["👩 faster / tante<br>(father's sister)<br>⚡ side-specific<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% MATERNAL SIDE – mors side
+    %% ═══════════════════════════════
+
+    MF["👴 morfar<br>(mother's father)<br>⚡ side-specific<br>Navn: ___"]
+    MM["👵 mormor<br>(mother's mother)<br>⚡ side-specific<br>Navn: ___"]
+
+    MORBROR["👨 morbror / onkel<br>(mother's brother)<br>⚡ side-specific<br>Navn: ___"]
+    MOSTER["👩 moster / tante<br>(mother's sister)<br>⚡ side-specific<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% PARENTS – forældre
+    %% ═══════════════════════════════
+
+    FAR["👨 far<br>(father)<br>Navn: ___"]
+    MOR["👩 mor<br>(mother)<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% ME, SPOUSE & SIBLINGS
+    %% ═══════════════════════════════
+
+    MIG["🧑 MIG<br>(me)<br>Navn: ___"]
+    AEGTE["💍 ægtefælle<br>(spouse)<br>Navn: ___"]
+
+    BROR["👦 bror<br>(brother)<br>Navn: ___"]
+    SOESTER["👧 søster<br>(sister)<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% SIBLINGS' SPOUSES
+    %% ═══════════════════════════════
+
+    SVOGER["👨 svoger<br>(brother-in-law)<br>🔄 either direction<br>Navn: ___"]
+    SVIGERINDE["👩 svigerinde<br>(sister-in-law)<br>🔄 either direction<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% SPOUSE'S PARENTS – svigerforældre
+    %% ═══════════════════════════════
+
+    SVIGERFAR["👴 svigerfar<br>(father-in-law)<br>🔄 no side distinction<br>Navn: ___"]
+    SVIGERMOR["👵 svigermor<br>(mother-in-law)<br>🔄 no side distinction<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% COUSINS – same word either side
+    %% ═══════════════════════════════
+
+    FAETTER1["👦 fætter<br>(male cousin)<br>🔄 either side<br>Navn: ___"]
+    KUSINE1["👧 kusine<br>(female cousin)<br>🔄 either side<br>Navn: ___"]
+    FAETTER2["👦 fætter<br>(male cousin)<br>🔄 either side<br>Navn: ___"]
+    KUSINE2["👧 kusine<br>(female cousin)<br>🔄 either side<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% CHILDREN – børn
+    %% ═══════════════════════════════
+
+    SOEN["👦 søn<br>(son)<br>Navn: ___"]
+    DATTER["👧 datter<br>(daughter)<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% CHILDREN'S SPOUSES
+    %% ═══════════════════════════════
+
+    SVIGERSOEN["👨 svigersøn<br>(son-in-law)<br>🔄 no side distinction<br>Navn: ___"]
+    SVIGERDATTER["👩 svigerdatter<br>(daughter-in-law)<br>🔄 no side distinction<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% GRANDCHILDREN – børnebørn
+    %% ═══════════════════════════════
+
+    BARNEBARN1["👶 barnebarn<br>(grandchild)<br>🔄 no gender distinction<br>Navn: ___"]
+    BARNEBARN2["👶 barnebarn<br>(grandchild)<br>🔄 no gender distinction<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% STEPFAMILY – stedfamilie
+    %% ═══════════════════════════════
+
+    STEDFAR["👨 stedfar<br>(stepfather)<br>Navn: ___"]
+    STEDMOR["👩 stedmor<br>(stepmother)<br>Navn: ___"]
+    STEDSOEN["👦 stedsøn<br>(stepson)<br>Navn: ___"]
+    STEDDATTER["👧 steddatter<br>(stepdaughter)<br>Navn: ___"]
+
+    %% ═══════════════════════════════
+    %% RELATIONSHIPS
+    %% ═══════════════════════════════
+
+    FF --> FAR
+    FM --> FAR
+    FF --> FARBROR
+    FF --> FASTER
+
+    MF --> MOR
+    MM --> MOR
+    MF --> MORBROR
+    MF --> MOSTER
+
+    FAR -->|"forældre"| MIG
+    MOR -->|"forældre"| MIG
+    FAR --> BROR
+    FAR --> SOESTER
+
+    SVIGERFAR --> AEGTE
+    SVIGERMOR --> AEGTE
+
+    MIG ---|"💍"| AEGTE
+
+    SOESTER --- SVOGER
+    BROR --- SVIGERINDE
+
+    FARBROR --> FAETTER1
+    FASTER --> KUSINE1
+    MORBROR --> FAETTER2
+    MOSTER --> KUSINE2
+
+    MIG -->|"barn / børn"| SOEN
+    MIG -->|"barn / børn"| DATTER
+
+    SOEN --> BARNEBARN1
+    DATTER --> BARNEBARN2
+
+    SOEN --- SVIGERDATTER
+    DATTER --- SVIGERSOEN
+
+    STEDFAR -.->|"sted-"| MIG
+    STEDMOR -.->|"sted-"| MIG
+    MIG -.-> STEDSOEN
+    MIG -.-> STEDDATTER
+
+    %% ═══════════════════════════════
+    %% STYLING
+    %% ═══════════════════════════════
+
+    classDef grandparent fill:#E8D5B7,stroke:#8B7355,color:#3B2F1E
+    classDef parent fill:#B5D8E8,stroke:#4A7C8F,color:#1A3A4A
+    classDef me fill:#FFD700,stroke:#B8860B,color:#3B2F1E,stroke-width:3px
+    classDef sibling fill:#C5E1A5,stroke:#689F38,color:#2E4A1A
+    classDef child fill:#FFAB91,stroke:#E64A19,color:#3B1A0A
+    classDef inlaw fill:#CE93D8,stroke:#7B1FA2,color:#2A0E3A
+    classDef step fill:#FFCC80,stroke:#EF6C00,color:#3B2200
+    classDef cousin fill:#A5D6A7,stroke:#388E3C,color:#1B4D1E
+    classDef grandchild fill:#EF9A9A,stroke:#C62828,color:#3B0A0A
+
+    class FF,FM,MF,MM grandparent
+    class FAR,MOR parent
+    class MIG,AEGTE me
+    class BROR,SOESTER sibling
+    class SOEN,DATTER child
+    class SVIGERFAR,SVIGERMOR,SVOGER,SVIGERINDE,SVIGERSOEN,SVIGERDATTER inlaw
+    class STEDFAR,STEDMOR,STEDSOEN,STEDDATTER step
+    class FAETTER1,KUSINE1,FAETTER2,KUSINE2 cousin
+    class BARNEBARN1,BARNEBARN2 grandchild
+    class FARBROR,FASTER,MORBROR,MOSTER sibling
