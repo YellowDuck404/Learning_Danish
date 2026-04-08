@@ -10,8 +10,8 @@ Danish is special in that it has **different words depending on which side of th
 
 | File | What it is |
 |------|------------|
-| `dansk_stamtrae.md` | The full exercise — vocabulary, tree diagram, legend, practice sentences, and word list |
-| `dansk_stamtrae_for_mermaid_live.txt` | Just the diagram code, ready to paste into Mermaid Live Editor |
+| `vocabulary/01-family-tree/family-tree.md` | The full exercise — vocabulary, tree diagram, legend, practice sentences, and word list |
+| `vocabulary/01-family-tree/family-tree-mermaid.txt` | Just the diagram code, ready to paste into Mermaid Live Editor |
 
 ---
 
@@ -22,7 +22,7 @@ Danish is special in that it has **different words depending on which side of th
 This is the easiest option. Works in any browser.
 
 1. Open **[mermaid.live](https://mermaid.live)** in your browser
-2. Open the file `dansk_stamtrae_for_mermaid_live.txt` in any text editor (Notepad is fine)
+2. Open the file `vocabulary/01-family-tree/family-tree-mermaid.txt` in any text editor (Notepad is fine)
 3. Select all the text (`Ctrl+A`) and copy it (`Ctrl+C`)
 4. In Mermaid Live Editor, clear the left panel and paste your code (`Ctrl+V`)
 5. The diagram appears instantly on the right
@@ -36,7 +36,7 @@ This is the easiest option. Works in any browser.
 1. Install [Visual Studio Code](https://code.visualstudio.com/) (free)
 2. Install the extension **Markdown Preview Mermaid Support** by Matt Bierner
    - Open VS Code → press `Ctrl+Shift+X` → search for the extension name → click Install
-3. Open `dansk_stamtrae.md` in VS Code
+3. Open `vocabulary/01-family-tree/family-tree.md` in VS Code
 4. Press `Ctrl+Shift+V` to open the preview panel
 5. The diagram renders inside the markdown document alongside the vocabulary and practice exercises
 
@@ -44,7 +44,7 @@ This is the easiest option. Works in any browser.
 
 ## How to fill in your family's names
 
-Open `dansk_stamtrae_for_mermaid_live.txt` (or the diagram section inside `dansk_stamtrae.md`) in a text editor. Find the node you want to update and replace `___` with the person's name.
+Open `vocabulary/01-family-tree/family-tree-mermaid.txt` (or the diagram section inside `family-tree.md`) in a text editor. Find the node you want to update and replace `___` with the person's name.
 
 **Example — before:**
 ```
