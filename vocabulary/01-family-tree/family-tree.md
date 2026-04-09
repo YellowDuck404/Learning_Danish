@@ -244,6 +244,16 @@ Polish originally made the same paternal/maternal distinction as Danish — and 
 | faster | father's sister | **ciotka / stryjenka** | *Ciotka* is general; side-specific forms are rare today |
 | moster | mother's sister | **ciotka** | Same word as for father's sister in modern Polish |
 
+**Spouses of aunts and uncles** also had their own terms — most now forgotten:
+
+| Relation | Danish | Traditional Polish | Modern Polish |
+|----------|--------|--------------------|---------------|
+| Father's brother's wife | (faster's counterpart's wife) | **stryjenka / stryjna** | ciotka |
+| Father's sister's husband | (no special term — just *mand*) | **pociot / wuj pociot** | wujek |
+| Mother's brother's wife | (no special term — just *kone*) | **wujenka** | ciotka |
+
+*Pociot* is the old Polish word for a relative by marriage rather than blood (*pociotek* = affinal kin). Calling your father's sister's husband *wujek* is universally understood today, but strictly speaking *wujek* belongs to the mother's side — the same side-confusion that Danish avoids entirely by simply saying *mand* (husband) with no special term needed.
+
 **Key insight:** Danish *preserved* the old Indo-European side-specific system and made it systematic with compounds. Polish *started* with the same system but has largely simplified it over time — much like English did, just less completely. As a Polish speaker, the logic of the Danish system should feel familiar even where the words look different.
 
 </details>
