@@ -17,9 +17,13 @@ Danish is special in that it has **different words depending on which side of th
 
 ## How to visualize the family tree
 
-### Option A — Mermaid Live Editor (no account, no install)
+> **Quickest option:** if you are reading this on GitHub, just open [`vocabulary/01-family-tree/family-tree.md`](vocabulary/01-family-tree/family-tree.md) — GitHub renders the diagram automatically, no tools needed.
 
-This is the easiest option. Works in any browser.
+---
+
+### Option A — Mermaid Live Editor (diagram only, no account, no install)
+
+Best when you want to **edit and immediately see** just the diagram.
 
 1. Open **[mermaid.live](https://mermaid.live)** in your browser
 2. Open the file `vocabulary/01-family-tree/family-tree-mermaid.txt` in any text editor (Notepad is fine)
@@ -31,7 +35,20 @@ This is the easiest option. Works in any browser.
 
 ---
 
-### Option B — VS Code with Mermaid preview (for those who want to edit comfortably)
+### Option B — StackEdit (full markdown + diagram, no account, no install)
+
+Best when you want to read the **full document** — vocabulary tables, legend, practice sentences, and diagram — all rendered together in a browser.
+
+1. Open **[stackedit.io/app#](https://stackedit.io/app#)** in your browser
+2. Dismiss or close the welcome document if one appears
+3. Open `vocabulary/01-family-tree/family-tree.md` in any text editor, select all (`Ctrl+A`) and copy (`Ctrl+C`)
+4. In StackEdit, click the folder icon (top right) → **New file**
+5. Paste your content (`Ctrl+V`) into the editor on the left
+6. The fully rendered document — including the family tree diagram — appears on the right
+
+---
+
+### Option C — VS Code with Mermaid preview (for those who want to edit comfortably)
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/) (free)
 2. Install the extension **Markdown Preview Mermaid Support** by Matt Bierner
