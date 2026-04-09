@@ -4,6 +4,8 @@
 
 Fill in the `___` with your family members' names to practise!
 
+> 🇵🇱 **Polish speakers:** look for the expandable sections throughout this document — they show how Danish compares to Polish and explain shared roots.
+
 ```mermaid
 graph TD
     %% ═══════════════════════════════
@@ -228,6 +230,24 @@ Try filling in sentences about your family:
 | morbror | uncle | mother's brother | *moder* + *broder* |
 | moster | aunt | mother's sister | *moder* + *søster* |
 
+<details>
+<summary>🇵🇱 Dla mówiących po polsku — odpowiedniki w języku polskim (For Polish speakers — Polish equivalents)</summary>
+
+Polish originally made the same paternal/maternal distinction as Danish — and some terms survive, though they are fading from everyday use:
+
+| Danish | English | Polish equivalent | Status in Polish |
+|--------|---------|-------------------|-----------------|
+| farfar | paternal grandfather | **dziadek** (no side distinction) | Polish uses one word for both sides |
+| mormor | maternal grandmother | **babcia** (no side distinction) | Polish uses one word for both sides |
+| farbror | father's brother | **stryj / stryjek** | Traditional; *wujek* increasingly used for all uncles |
+| morbror | mother's brother | **wuj / wujek** | Common; the distinction is still understood |
+| faster | father's sister | **ciotka / stryjenka** | *Ciotka* is general; side-specific forms are rare today |
+| moster | mother's sister | **ciotka** | Same word as for father's sister in modern Polish |
+
+**Key insight:** Danish *preserved* the old Indo-European side-specific system and made it systematic with compounds. Polish *started* with the same system but has largely simplified it over time — much like English did, just less completely. As a Polish speaker, the logic of the Danish system should feel familiar even where the words look different.
+
+</details>
+
 ### Etymologi (Etymology)
 
 All eight side-specific terms are **transparent compounds** — you can hear exactly who they describe:
@@ -240,6 +260,23 @@ All eight side-specific terms are **transparent compounds** — you can hear exa
 So *faster* is literally *fader* + *søster*, contracted over centuries. The same logic builds the entire system.
 
 English once had the same precision — *faðu* (paternal aunt) and *modrige* (maternal aunt) — but lost it, collapsing everything into the borrowed French/Latin "aunt" and "uncle". Danish kept the original Germanic distinctions intact.
+
+<details>
+<summary>🇵🇱 Dla mówiących po polsku — korzenie słów (For Polish speakers — word roots)</summary>
+
+The Danish root words are **cognates** of everyday Polish words — they descend from the same Proto-Indo-European ancestors, just shaped differently over ~4000 years:
+
+| PIE root | Danish | Polish | English |
+|----------|--------|--------|---------|
+| *ph₂tḗr* | **fader** (→ far) | **ojciec** | father |
+| *méh₂tēr* | **moder** (→ mor) | **matka** | mother |
+| *bʰréh₂tēr* | **broder** (→ bror) | **brat** | brother |
+| *swésōr* | **søster** | **siostra** | sister |
+| *suh₁nús* | **søn** | **syn** | son |
+
+So when you read *faster* = *fader* + *søster*, you are looking at the same roots as Polish *ojciec* and *siostra* — just in their North Germanic form. The sounds drifted, the meaning stayed.
+
+</details>
 
 ### 🔄 Same word – no side distinction
 
