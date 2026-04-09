@@ -217,16 +217,29 @@ Try filling in sentences about your family:
 
 ### ⚡ Side-specific words (unique to Danish)
 
-| Danish | English | Which side? |
-|--------|---------|-------------|
-| farfar | grandfather | paternal |
-| farmor | grandmother | paternal |
-| morfar | grandfather | maternal |
-| mormor | grandmother | maternal |
-| farbror | uncle | father's brother |
-| faster | aunt | father's sister |
-| morbror | uncle | mother's brother |
-| moster | aunt | mother's sister |
+| Danish | English | Which side? | Literally |
+|--------|---------|-------------|-----------|
+| farfar | grandfather | paternal | *fader* + *fader* |
+| farmor | grandmother | paternal | *fader* + *moder* |
+| morfar | grandfather | maternal | *moder* + *fader* |
+| mormor | grandmother | maternal | *moder* + *moder* |
+| farbror | uncle | father's brother | *fader* + *broder* |
+| faster | aunt | father's sister | *fader* + *søster* |
+| morbror | uncle | mother's brother | *moder* + *broder* |
+| moster | aunt | mother's sister | *moder* + *søster* |
+
+### Etymologi (Etymology)
+
+All eight side-specific terms are **transparent compounds** — you can hear exactly who they describe:
+
+- **far / fader** = father (Old Norse *faðir*)
+- **mor / moder** = mother (Old Norse *móðir*)
+- **bror / broder** = brother (Old Norse *bróðir*)
+- **søster** = sister (Old Norse *systir*)
+
+So *faster* is literally *fader* + *søster*, contracted over centuries. The same logic builds the entire system.
+
+English once had the same precision — *faðu* (paternal aunt) and *modrige* (maternal aunt) — but lost it, collapsing everything into the borrowed French/Latin "aunt" and "uncle". Danish kept the original Germanic distinctions intact.
 
 ### 🔄 Same word – no side distinction
 
