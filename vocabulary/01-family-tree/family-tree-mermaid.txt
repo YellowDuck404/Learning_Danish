@@ -31,7 +31,7 @@ graph TD
     %% ═══════════════════════════════
 
     MIG["🧑 MIG<br>(me)<br>Navn: ___"]
-    AEGTE["💍 ægtefælle<br>(spouse)<br>Navn: ___"]
+    AEGTE["💍 ægtefælle (spouse)<br>· kæreste (bf / gf)<br>· forlovede (fiancé/e)<br>· samlever (live-in partner)<br>· partner<br>🔄 all gender-neutral<br>Navn: ___"]
 
     BROR["👦 bror<br>(brother)<br>Navn: ___"]
     SOESTER["👧 søster<br>(sister)<br>Navn: ___"]

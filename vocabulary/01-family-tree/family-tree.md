@@ -38,7 +38,7 @@ graph TD
     %% ═══════════════════════════════
 
     MIG["🧑 MIG<br>(me)<br>Navn: ___"]
-    AEGTE["💍 ægtefælle<br>(spouse)<br>Navn: ___"]
+    AEGTE["💍 ægtefælle (spouse)<br>· kæreste (bf / gf)<br>· forlovede (fiancé/e)<br>· samlever (live-in partner)<br>· partner<br>🔄 all gender-neutral<br>Navn: ___"]
 
     BROR["👦 bror<br>(brother)<br>Navn: ___"]
     SOESTER["👧 søster<br>(sister)<br>Navn: ___"]
@@ -219,3 +219,17 @@ Try filling in sentences about your family:
 | barnebarn | grandchild | any gender |
 | onkel | uncle | generic (informal) |
 | tante | aunt | generic (informal) |
+
+### 💍 Partner / relationship status (all gender-neutral)
+
+| Danish | English | Note |
+|--------|---------|------|
+| ægtefælle | spouse | married partner |
+| kæreste | boyfriend / girlfriend | most common everyday term |
+| forlovede | fiancé / fiancée | engaged partner |
+| samlever / samboer | live-in partner / cohabitant | unmarried, living together |
+| samlevende | cohabiting | used as an adjective ("we are samlevende") |
+| papirløst ægteskab | common-law marriage | literally "paperless marriage" — very common in Denmark |
+| partner | partner | formal / younger usage, borrowed from English |
+| min fyr | my guy | informal, specifies male partner |
+| min pige | my girl | informal, specifies female partner |
