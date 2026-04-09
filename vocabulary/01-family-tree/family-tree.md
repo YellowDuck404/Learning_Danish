@@ -38,7 +38,14 @@ graph TD
     %% ═══════════════════════════════
 
     MIG["🧑 MIG<br>(me)<br>Navn: ___"]
-    AEGTE["💍 ægtefælle (spouse)<br>· kæreste (bf / gf)<br>· forlovede (fiancé/e)<br>· samlever (live-in partner)<br>· partner<br>🔄 all gender-neutral<br>Navn: ___"]
+    AEGTE["💍 ægtefælle<br>(spouse)<br>🔄 gender-neutral<br>Navn: ___"]
+
+    KAERESTE["kæreste<br>(boyfriend / girlfriend)"]
+    FORLOVEDE["forlovede<br>(fiancé / fiancée)"]
+    SAMLEVER["samlever<br>(live-in partner)"]
+    PARTNERNODE["partner"]
+    MAND["👨 mand<br>(husband)"]
+    KONE["👩 kone<br>(wife)"]
 
     BROR["👦 bror<br>(brother)<br>Navn: ___"]
     SOESTER["👧 søster<br>(sister)<br>Navn: ___"]
@@ -120,6 +127,13 @@ graph TD
 
     MIG ---|"💍"| AEGTE
 
+    AEGTE -.- KAERESTE
+    AEGTE -.- FORLOVEDE
+    AEGTE -.- SAMLEVER
+    AEGTE -.- PARTNERNODE
+    AEGTE -.- MAND
+    AEGTE -.- KONE
+
     SOESTER --- SVOGER
     BROR --- SVIGERINDE
 
@@ -155,10 +169,14 @@ graph TD
     classDef step fill:#FFCC80,stroke:#EF6C00,color:#3B2200
     classDef cousin fill:#A5D6A7,stroke:#388E3C,color:#1B4D1E
     classDef grandchild fill:#EF9A9A,stroke:#C62828,color:#3B0A0A
+    classDef partnerAlt fill:#fffdf2,stroke:#F9A825,stroke-dasharray:5 5,color:#5D4A00
+    classDef spouseTerm fill:#FFE97A,stroke:#F9A825,stroke-dasharray:5 5,color:#3B2F1E
 
     class FF,FM,MF,MM grandparent
     class FAR,MOR parent
     class MIG,AEGTE me
+    class KAERESTE,FORLOVEDE,SAMLEVER,PARTNERNODE partnerAlt
+    class MAND,KONE spouseTerm
     class BROR,SOESTER sibling
     class SOEN,DATTER child
     class SVIGERFAR,SVIGERMOR,SVOGER,SVIGERINDE,SVIGERSOEN,SVIGERDATTER inlaw
@@ -172,12 +190,14 @@ graph TD
 
 ## Symbolforklaring (Legend)
 
-| Symbol | Meaning |
-|--------|---------|
+| Symbol / style | Meaning |
+|----------------|---------|
 | ⚡ | **Side-specific** – Danish distinguishes paternal vs. maternal side |
 | 🔄 | **No distinction** – same word regardless of side or direction |
 | ─── | Marriage / partnership |
-| ┄┄┄ | Step-relationship (stedfamilie) |
+| ┄┄┄ | Step-relationship (*stedfamilie*) |
+| Dashed border, mid-yellow | Gender-specific married terms: *mand* (husband) / *kone* (wife) |
+| Dashed border, pale | Alternative partner terms – use whichever fits your situation |
 
 ---
 
@@ -224,7 +244,9 @@ Try filling in sentences about your family:
 
 | Danish | English | Note |
 |--------|---------|------|
-| ægtefælle | spouse | married partner |
+| ægtefælle | spouse | married partner (gender-neutral) |
+| mand | husband | gender-specific |
+| kone | wife | gender-specific |
 | kæreste | boyfriend / girlfriend | most common everyday term |
 | forlovede | fiancé / fiancée | engaged partner |
 | samlever / samboer | live-in partner / cohabitant | unmarried, living together |
